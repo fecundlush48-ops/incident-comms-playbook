@@ -1,0 +1,4 @@
+Severity,Primary Owner,Backup Owner,Response SLA,Channel
+SEV-1,Incident Commander,VP Engineering,15 min,#incident-war-room
+SEV-2,Support Lead,Backend On-Call,30 min, #support-escalations
+SEV-3,Tier 2 Support, Product Manager, 2 hours, #bug-triage
